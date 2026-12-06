@@ -42,7 +42,7 @@ Como cada pasta é um projeto isolado e os arquivos de dependências (`node_modu
 
 ### 1. Clone o repositório
 ```bash
-git clone https://github.com
+git clone https://github.com/guihcavalcante/sqlite-typescript-lab.git
 cd sqlite-typescript-lab
 ```
 
