@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Locadora - Cadastro de Veículos</title>
+</head>
+<body>
+  <h1>Locadora de Veículos - Cadastro da Frota</h1>
+  <h2>Novo veículo</h2>
+
+  <form action="/veiculos/cadastrar" method="POST">
+    <label for="tipo">Tipo:</label>
+    <select id="tipo" name="tipo" required>
+      <option value="Carro">Carro</option>
+      <option value="Motocicleta">Motocicleta</option>
+    </select>
+    <br><br>
+
+    <label for="marca">Marca:</label>
+    <input type="text" id="marca" name="marca" required>
+    <br><br>
+
+    <label for="modelo">Modelo:</label>
+    <input type="text" id="modelo" name="modelo" required>
+    <br><br>
+
+    <label for="ano">Ano:</label>
+    <input type="number" id="ano" name="ano" min="1950" step="1" required>
+    <br><br>
+
+    <label for="valorDiaria">Valor da diária (R$):</label>
+    <input type="number" id="valorDiaria" name="valorDiaria" min="0.01" step="0.01" required>
+    <br><br>
+
+    <label for="quantidadePortas">Quantidade de portas (se for Carro):</label>
+    <input type="number" id="quantidadePortas" name="quantidadePortas" min="2" max="5" step="1">
+    <br><br>
+
+    <label for="cilindradas">Cilindradas (se for Motocicleta):</label>
+    <input type="number" id="cilindradas" name="cilindradas" min="50" step="1">
+    <br><br>
+
+    <button type="submit">Cadastrar veículo</button>
+  </form>
+
+  <hr>
+  <p><a href="/veiculos">Ver frota cadastrada</a></p>
+</body>
+</html>

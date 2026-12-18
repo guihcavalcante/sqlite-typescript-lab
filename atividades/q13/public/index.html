@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cadastro e Gerenciamento de Cursos</title>
+</head>
+<body>
+  <h1>Instituição de Ensino - Cadastro de Cursos</h1>
+  <h2>Novo curso</h2>
+
+  <form action="/cursos/cadastrar" method="POST">
+    <label for="nome">Nome do curso:</label>
+    <input type="text" id="nome" name="nome" required>
+    <br><br>
+
+    <label for="descricao">Descrição:</label>
+    <input type="text" id="descricao" name="descricao" required>
+    <br><br>
+
+    <label for="cargaHoraria">Carga horária (horas):</label>
+    <input type="number" id="cargaHoraria" name="cargaHoraria" min="1" step="1" required>
+    <br><br>
+
+    <label for="modalidade">Modalidade:</label>
+    <select id="modalidade" name="modalidade" required>
+      <option value="Presencial">Presencial</option>
+      <option value="EAD">EAD</option>
+      <option value="Híbrida">Híbrida</option>
+    </select>
+    <br><br>
+
+    <label for="situacao">Situação:</label>
+    <select id="situacao" name="situacao" required>
+      <option value="Ativo">Ativo</option>
+      <option value="Inativo">Inativo</option>
+    </select>
+    <br><br>
+
+    <button type="submit">Cadastrar curso</button>
+  </form>
+
+  <hr>
+  <p>
+    <a href="/cursos">Ver todos os cursos</a> |
+    <a href="/cursos?situacao=Ativo">Somente cursos ativos</a>
+  </p>
+</body>
+</html>

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gerenciamento de Tarefas</title>
+</head>
+<body>
+  <h1>Equipe de Software - Gerenciamento de Tarefas</h1>
+  <h2>Cadastrar tarefa</h2>
+
+  <form action="/tarefas/cadastrar" method="POST">
+    <label for="titulo">Título:</label>
+    <input type="text" id="titulo" name="titulo" required>
+    <br><br>
+
+    <label for="descricao">Descrição:</label>
+    <input type="text" id="descricao" name="descricao">
+    <br><br>
+
+    <label for="responsavel">Responsável:</label>
+    <input type="text" id="responsavel" name="responsavel" required>
+    <br><br>
+
+    <label for="prioridade">Prioridade:</label>
+    <select id="prioridade" name="prioridade" required>
+      <option value="Baixa">Baixa</option>
+      <option value="Média">Média</option>
+      <option value="Alta">Alta</option>
+    </select>
+    <br><br>
+
+    <label for="status">Status:</label>
+    <select id="status" name="status" required>
+      <option value="Pendente">Pendente</option>
+      <option value="Em andamento">Em andamento</option>
+      <option value="Concluída">Concluída</option>
+    </select>
+    <br><br>
+
+    <button type="submit">Cadastrar tarefa</button>
+  </form>
+
+  <hr>
+  <p>
+    <a href="/tarefas">Listar tarefas</a> |
+    <a href="/tarefas/resumo">Resumo (título e status)</a>
+  </p>
+</body>
+</html>

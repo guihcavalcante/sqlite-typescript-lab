@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cadastro de Alunos e Notas</title>
+</head>
+<body>
+  <h1>Cadastro de Alunos e Notas</h1>
+
+  <h2>Cadastrar aluno</h2>
+  <form action="/alunos" method="POST">
+    <label for="nome">Nome:</label>
+    <input type="text" id="nome" name="nome" required>
+    <br><br>
+
+    <label for="email">E-mail:</label>
+    <input type="email" id="email" name="email" required>
+    <br><br>
+
+    <button type="submit">Cadastrar aluno</button>
+  </form>
+
+  <hr>
+
+  <h2>Registrar nota</h2>
+  <form action="/notas" method="POST">
+    <label for="aluno_id">ID do aluno:</label>
+    <input type="number" id="aluno_id" name="aluno_id" min="1" step="1" required>
+    <br><br>
+
+    <label for="disciplina">Disciplina:</label>
+    <input type="text" id="disciplina" name="disciplina" required>
+    <br><br>
+
+    <label for="nota">Nota (0 a 10):</label>
+    <input type="number" id="nota" name="nota" min="0" max="10" step="0.1" required>
+    <br><br>
+
+    <button type="submit">Registrar nota</button>
+  </form>
+
+  <hr>
+  <p>
+    <a href="/alunos">Ver alunos e médias</a> |
+    <a href="/notas">Ver boletim de notas (INNER JOIN)</a>
+  </p>
+</body>
+</html>

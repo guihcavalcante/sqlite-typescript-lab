@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chamados Técnicos</title>
+</head>
+<body>
+  <h1>Suporte de Informática - Chamados Técnicos</h1>
+  <h2>Abrir novo chamado</h2>
+
+  <form action="/chamados/cadastrar" method="POST">
+    <label for="cliente">Cliente:</label>
+    <input type="text" id="cliente" name="cliente" required>
+    <br><br>
+
+    <label for="descricaoProblema">Descrição do problema:</label>
+    <input type="text" id="descricaoProblema" name="descricaoProblema" required>
+    <br><br>
+
+    <label for="tecnicoResponsavel">Técnico responsável:</label>
+    <input type="text" id="tecnicoResponsavel" name="tecnicoResponsavel" required>
+    <br><br>
+
+    <label for="dataAbertura">Data de abertura:</label>
+    <input type="date" id="dataAbertura" name="dataAbertura" required>
+    <br><br>
+
+    <label for="status">Status:</label>
+    <select id="status" name="status" required>
+      <option value="Aberto">Aberto</option>
+      <option value="Em atendimento">Em atendimento</option>
+      <option value="Finalizado">Finalizado</option>
+    </select>
+    <br><br>
+
+    <button type="submit">Registrar chamado</button>
+  </form>
+
+  <hr>
+  <p><a href="/chamados">Ver todos os chamados</a></p>
+</body>
+</html>
