@@ -3,7 +3,7 @@ import path from "path";
 import db from "./database/conexao";
 
 const app = express();
-const PORTA = 3000;
+const PORTA = Number(process.env.PORT) || 3000;
 const STATUS_VALIDOS = ["Pendente", "Em andamento", "Concluída"];
 
 app.use(express.urlencoded({ extended: true }));

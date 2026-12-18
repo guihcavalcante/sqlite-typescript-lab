@@ -3,7 +3,7 @@ import path from "path";
 import AlunoRepository from "./repositories/AlunoRepository";
 
 const app = express();
-const PORTA = 3000;
+const PORTA = Number(process.env.PORT) || 3000;
 const repository = new AlunoRepository();
 
 app.use(express.static(path.join(process.cwd(), "public")));

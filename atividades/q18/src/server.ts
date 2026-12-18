@@ -6,7 +6,7 @@ import ProdutoRepository from "./repositories/ProdutoRepository";
 import FuncionarioRepository from "./repositories/FuncionarioRepository";
 
 const app = express();
-const PORTA = 3000;
+const PORTA = Number(process.env.PORT) || 3000;
 const produtoRepo = new ProdutoRepository();
 const funcionarioRepo = new FuncionarioRepository();
 

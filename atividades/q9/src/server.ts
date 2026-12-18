@@ -4,7 +4,7 @@ import Funcionario from "./models/Funcionario";
 import FuncionarioRepository from "./repositories/FuncionarioRepository";
 
 const app = express();
-const PORTA = 3000;
+const PORTA = Number(process.env.PORT) || 3000;
 const repository = new FuncionarioRepository();
 
 app.use(express.urlencoded({ extended: true }));

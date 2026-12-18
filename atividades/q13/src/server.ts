@@ -4,7 +4,7 @@ import Curso, { SITUACOES_VALIDAS } from "./models/Curso";
 import CursoRepository from "./repositories/CursoRepository";
 
 const app = express();
-const PORTA = 3000;
+const PORTA = Number(process.env.PORT) || 3000;
 const repository = new CursoRepository();
 
 app.use(express.urlencoded({ extended: true }));

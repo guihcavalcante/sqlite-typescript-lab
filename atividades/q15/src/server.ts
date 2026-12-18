@@ -4,7 +4,7 @@ import Produto from "./models/Produto";
 import ProdutoRepository from "./repositories/ProdutoRepository";
 
 const app = express();
-const PORTA = 3000;
+const PORTA = Number(process.env.PORT) || 3000;
 const repository = new ProdutoRepository();
 
 app.use(express.urlencoded({ extended: true }));

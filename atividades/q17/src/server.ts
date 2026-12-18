@@ -4,7 +4,7 @@ import Chamado, { STATUS_CHAMADO } from "./models/Chamado";
 import ChamadoRepository from "./repositories/ChamadoRepository";
 
 const app = express();
-const PORTA = 3000;
+const PORTA = Number(process.env.PORT) || 3000;
 const repository = new ChamadoRepository();
 
 app.use(express.urlencoded({ extended: true }));

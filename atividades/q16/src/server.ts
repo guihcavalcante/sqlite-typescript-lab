@@ -4,7 +4,7 @@ import Lancamento from "./models/Lancamento";
 import LancamentoRepository from "./repositories/LancamentoRepository";
 
 const app = express();
-const PORTA = 3000;
+const PORTA = Number(process.env.PORT) || 3000;
 const repository = new LancamentoRepository();
 
 app.use(express.urlencoded({ extended: true }));

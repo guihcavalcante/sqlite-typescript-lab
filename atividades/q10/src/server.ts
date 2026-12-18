@@ -4,7 +4,7 @@ import Livro from "./models/Livro";
 import LivroRepository from "./repositories/LivroRepository";
 
 const app = express();
-const PORTA = 3000;
+const PORTA = Number(process.env.PORT) || 3000;
 const repository = new LivroRepository();
 
 app.use(express.urlencoded({ extended: true }));

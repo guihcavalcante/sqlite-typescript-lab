@@ -3,7 +3,7 @@ import path from "path";
 import ContatoRepository from "./repositories/ContatoRepository";
 
 const app = express();
-const PORTA = 3000;
+const PORTA = Number(process.env.PORT) || 3000;
 const repository = new ContatoRepository();
 
 app.use(express.urlencoded({ extended: true }));
